@@ -1,0 +1,194 @@
+/* ===================================
+   CLIENTS LOGO SLIDER ANIMATION
+   ================================== */
+
+/* Clients Section Container */
+.clients-section {
+    padding: 80px 0 60px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.clients-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.clients-description {
+    font-size: 1rem;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto 60px;
+    line-height: 1.6;
+}
+
+/* Logo Slider Container */
+.logo-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 30px 0;
+    background: #ffffff;
+}
+
+/* Gradient Overlay for Smooth Edges */
+.logo-slider::before,
+.logo-slider::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 150px;
+    height: 100%;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.logo-slider::before {
+    left: 0;
+    background: linear-gradient(to right, #ffffff 0%, rgba(255,255,255,0) 100%);
+}
+
+.logo-slider::after {
+    right: 0;
+    background: linear-gradient(to left, #ffffff 0%, rgba(255,255,255,0) 100%);
+}
+
+/* Logo Track - The Moving Container */
+.logo-track {
+    display: flex;
+    align-items: center;
+    animation: slideLeft 40s linear infinite;
+    width: max-content;
+}
+
+/* Pause animation on hover */
+.logo-track:hover {
+    animation-play-state: paused;
+}
+
+/* Keyframe Animation - Move from right to left */
+@keyframes slideLeft {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Individual Logo Item */
+.logo-item {
+    flex-shrink: 0;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    min-width: 200px;
+}
+
+/* Logo Image Styling */
+.logo-item img {
+    max-height: 50px;
+    max-width: 160px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(100%) brightness(0.5) contrast(0.8);
+    opacity: 0.6;
+    transition: all 0.4s ease;
+}
+
+/* Hover Effect on Logo */
+.logo-item:hover img {
+    filter: grayscale(0%) brightness(1) contrast(1);
+    opacity: 1;
+    transform: scale(1.08);
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   ================================== */
+
+@media (max-width: 768px) {
+    .clients-title {
+        font-size: 2rem;
+    }
+
+    .clients-description {
+        font-size: 0.95rem;
+        padding: 0 20px;
+    }
+
+    .logo-item {
+        padding: 0 35px;
+        height: 100px;
+        min-width: 160px;
+    }
+
+    .logo-item img {
+        max-height: 40px;
+        max-width: 130px;
+    }
+
+    .logo-slider::before,
+    .logo-slider::after {
+        width: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .clients-title {
+        font-size: 1.75rem;
+    }
+
+    .logo-item {
+        padding: 0 25px;
+        height: 80px;
+        min-width: 140px;
+    }
+
+    .logo-item img {
+        max-height: 35px;
+        max-width: 110px;
+    }
+}
+
+/* ===================================
+   OPTIONAL: DARK MODE VARIANT
+   ================================== */
+.clients-section.dark-mode {
+    background: #1a1a1a;
+}
+
+.clients-section.dark-mode .clients-title {
+    color: #ffffff;
+}
+
+.clients-section.dark-mode .clients-description {
+    color: #cccccc;
+}
+
+.clients-section.dark-mode .logo-slider {
+    background: #1a1a1a;
+}
+
+.clients-section.dark-mode .logo-slider::before {
+    background: linear-gradient(to right, #1a1a1a 0%, rgba(26,26,26,0) 100%);
+}
+
+.clients-section.dark-mode .logo-slider::after {
+    background: linear-gradient(to left, #1a1a1a 0%, rgba(26,26,26,0) 100%);
+}
+
+.clients-section.dark-mode .logo-item img {
+    filter: grayscale(100%) brightness(0.8);
+    opacity: 0.7;
+}
+
+.clients-section.dark-mode .logo-item:hover img {
+    filter: grayscale(0%) brightness(1);
+    opacity: 1;
+}
