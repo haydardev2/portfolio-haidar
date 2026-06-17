@@ -2,7 +2,7 @@
 
 :root {
   --color-info: #0dcaf0;
-  --color-lin: #F6850C;
+  --color-lin: #112E81;
   --color-yt: #ff0808;
 }
 
@@ -51,16 +51,28 @@ nav .container a:hover {
 }
 
 nav .container a.btn-lin {
-  color: white;
+  /* color: white;
   border: 1px solid white;
+  transition: 0.3s; */
+  background-color: #0dcaf0;
+  border: 1px solid #0dcaf0;
+  color: #000 !important;
+
+  box-shadow: 0 0 12px rgba(13, 202, 240, 0.5);
   transition: 0.3s;
 }
 
 
 nav .container a.btn-lin:hover {
-  color: white;
+  /* color: white;
   background-color: var(--color-lin);
   border: 1px solid var(--color-lin);
+  transition: 0.3s; */
+  background-color: transparent;
+  border-color: #0dcaf0;
+  color: #0dcaf0 !important;
+
+  box-shadow: 0 0 25px rgba(13, 202, 240, 0.9);
   transition: 0.3s;
 }
 
@@ -112,7 +124,7 @@ nav .container a.btn-lin:hover {
   height: 100vh;
   display: flex;
   align-items: center;
-  background-image: url(../assets/3d-bg.webp);
+  background-image: url(../assets/digital.jpg);
   color: white;
   position: relative;
 }
@@ -160,7 +172,39 @@ nav .container a.btn-lin:hover {
 .hero .btn:hover .icon-cv {
   padding-left: 0.5rem;
   padding-right: 0.4rem;
+} 
+
+
+.hero .btn-info {
+  background-color: #0dcaf0;
+  border: 1px solid #0dcaf0;
+  color: #000;
+
+  box-shadow: 0 0 12px rgba(13, 202, 240, 0.5);
+  transition: all 0.3s ease;
 }
+
+.hero .btn-info:hover {
+  background-color: transparent;
+  color: #0dcaf0;
+  border-color: #0dcaf0;
+
+  box-shadow: 0 0 25px rgba(13, 202, 240, 0.9);
+}
+
+/* .hero .btn-outline-info {
+  color: #0dcaf0;
+  border-color: #0dcaf0;
+  box-shadow: 0 0 10px rgba(13, 202, 240, 0.5);
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+.hero .btn-outline-info:hover {
+  background-color: #0dcaf0;
+  color: #000;
+  box-shadow: 0 0 20px rgba(13, 202, 240, 0.8);
+} */
 
 /* Pengalaman */
 .pengalaman-img {
@@ -244,7 +288,7 @@ ul.informasi-saya {
 
 /* Footer */
 footer {
-  background-image: url(../assets/3d-bg.webp);
+  background-image: url(../assets/digital.jpg);
   color: white;
 }
 
@@ -293,13 +337,13 @@ footer h1 {
   transform: rotate(360deg);
 }
 
-.ikon a.fb:hover {
+/* .ikon a.fb:hover {
   background-color: #F6850C;
   transform: rotate(360deg);
-}
+} */
 
 .ikon a.lin:hover {
-  background-color: #F6850C;
+  background-color: #0dcaf0;
   transform: rotate(360deg);
 }
 
